@@ -50,7 +50,7 @@ Mechanics: there are ramp jumps, driving, jam spills, and air floating.
 
 Dynamics: jumping off the ramps, and drifting in the jelly to get extra points.
 
-Art Style: low saturation--warm colors; the background is an orange tint representing the nostalgia of a long time ago. 
+Art Style: low saturation--warm colors; the background is an orange tint representing the nostalgia of a long time ago. I'm thinking the game is 2.5D
 Accent colors includes green and brown. Camera is top-down (known as 3/4 angle) to help look for future obstacles. Game is about the characters working together and stopping evil. I'm aiming for a similar art style to Sonic Frontiers. The world will be very simple with not too many objects. Characters will be cel-shaded. (I'll do some research on that) 
 
 Aesthetic: player feels expression because they can edit their motorcycle at the hangar
