@@ -1,0 +1,33 @@
+# Unity project inside dgd-design-portfolio
+# Paste everything below into GitHub Desktop:
+# Repository > Repository settings > Ignored files > Save
+# These keep Unity's generated folders out of your repo.
+
+dgd-game-dev/[Ll]ibrary/
+dgd-game-dev/[Tt]emp/
+dgd-game-dev/[Oo]bj/
+dgd-game-dev/[Bb]uild/
+dgd-game-dev/[Bb]uilds/
+dgd-game-dev/[Ll]ogs/
+dgd-game-dev/[Uu]ser[Ss]ettings/
+dgd-game-dev/[Mm]emoryCaptures/
+dgd-game-dev/[Rr]ecordings/
+dgd-game-dev/.vs/
+dgd-game-dev/.vscode/
+dgd-game-dev/.idea/
+dgd-game-dev/*.csproj
+dgd-game-dev/*.sln
+dgd-game-dev/*.suo
+dgd-game-dev/*.user
+dgd-game-dev/*.userprefs
+dgd-game-dev/*.pidb
+dgd-game-dev/*.booproj
+dgd-game-dev/*.svd
+dgd-game-dev/*.pdb
+dgd-game-dev/*.mdb
+dgd-game-dev/*.opendb
+dgd-game-dev/*.VC.db
+dgd-game-dev/*.apk
+dgd-game-dev/*.aab
+dgd-game-dev/*.unitypackage
+dgd-game-dev/sysinfo.txt
